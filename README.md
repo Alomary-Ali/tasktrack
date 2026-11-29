@@ -1,26 +1,32 @@
-# TaskTrack
+# tasktrack
 
-## Current repository contents
+A minimal HTML practice repository. The current source contains one sample HTML page and a Theia IDE settings file. Despite the repository name, no task-tracking application or task-management functionality is implemented in the inspected files.
 
-The inspected `master` branch currently contains a very small HTML sample:
+**Languages:** [English](README.md) | [العربية](README.ar.md)
 
-- `SampleFolder/sample_folder.html`: a standalone HTML page with a heading and a button labelled `SampleFolder`.
-- `.theia/settings.json`: workspace settings for Theia.
+## Current contents
 
-Despite the repository name, the current files do not demonstrate a task-management application, task storage, user accounts, backend services, or task workflows. This README describes only what is present and does not imply those features exist.
+| Path | Description |
+|---|---|
+| SampleFolder/sample_folder.html | A basic HTML page with a heading and a button |
+| .theia/settings.json | Workspace editor settings for Theia |
 
 ## Preview
 
-Open `SampleFolder/sample_folder.html` in a browser to view the static sample page. The button is currently markup only; no behavior is implemented in the inspected file.
+Open SampleFolder/sample_folder.html in a web browser to view the sample page. It currently contains only a page title, heading, and button.
 
-## Development status
+## Development
 
-This repository appears to be a minimal sample or starting point. There is no verified package manifest, dependency installation procedure, automated test command, or build pipeline in the inspected tree.
+No package manifest, JavaScript application, backend, or build pipeline is present in the inspected repository root.
 
-## Contributing
+You can edit the sample page directly and add a stylesheet or scripts as the project evolves.
 
-When the project grows, update this document with verified functionality, setup instructions, architecture, and test/build commands.
+## Suggested next steps
 
-## Language
+1. Decide whether this repository is intended to remain an HTML learning exercise or become a task-tracking application.
+2. If building a task tracker, define its user flows and data model before describing features.
+3. Add implementation files and setup instructions as they are created.
 
-See [README.ar.md](README.ar.md) for Arabic.
+## License
+
+No license file is currently present. Add an explicit license before inviting reuse or redistribution.
